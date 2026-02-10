@@ -13,7 +13,7 @@ const AuthLayout = ({children}:AuthLayoutProps) => {
     <main className="  min-h-screen">
     <div className=" mx-auto max-w-screen-2xl p-4">
       <nav className="flex justify-between items-center">
-        <Image src ="/LOGO_TASK_CORPORATOR.jpeg" width={152} height={56} alt="Logo" />
+        <Image src ="/taskcorporator.png" width={152} height={56} alt="Logo" />
           <Button variant="secondary">
             Sign Up
           </Button>
