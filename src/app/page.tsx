@@ -11,6 +11,8 @@ export default function Home() {
   <Button variant="ghost" size="sm">Ghost</Button>
   <Button variant="muted" size="sm">Muted</Button>
   <Button variant="teritary" size="sm">Teritary</Button>
+
+  
   </div>
   </>
   )
